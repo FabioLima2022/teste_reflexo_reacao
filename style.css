@@ -1,0 +1,45 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(180deg, #020024, #090979, #00d4ff);
+    color: #fff;
+    text-align: center;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+}
+
+.circle {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin: 20px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.red {
+    background-color: red;
+}
+
+.green {
+    background-color: green;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+canvas {
+    margin-top: 20px;
+    background: #fff;
+    border-radius: 8px;
+}
